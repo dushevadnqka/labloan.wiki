@@ -1,2 +1,3 @@
-Welcome to the labloan wiki!
-x
+# LabLoan
+
+Equipment booking for a university lab. See the pages in the sidebar.
