@@ -4,7 +4,7 @@ Booking requests rise sharply before exams. Last term, microscopes and oscillosc
 
 ## What is and is not defined
 
-- LabLoan has no notion of an exam week or exam period. Nothing in the system marks them.
+- LabLoan has no concept of an exam week or exam period. Nothing in the system marks them.
 - The Registrar publishes the exam dates each term. The lab does not receive them in a form LabLoan can use.
 - The lab has not decided how to give students who have an exam a better chance. Ideas that came up: priority for students with an exam, more equipment loans, a longer waitlist. None is agreed.
 
